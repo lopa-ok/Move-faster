@@ -1,0 +1,28 @@
+[gd_scene load_steps=2 format=3 uid="uid://p8vun8nwjsxx"]
+
+[ext_resource type="Script" uid="uid://b3qwla268tx1t" path="res://scenes/scripts/hud.gd" id="1_vt1i4"]
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource("1_vt1i4")
+
+[node name="Margin" type="MarginContainer" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = -16.0
+offset_bottom = -16.0
+
+[node name="VBox" type="VBoxContainer" parent="Margin"]
+layout_mode = 2
+
+[node name="BoxesLabel" type="Label" parent="Margin/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Boxes: 0/0"
+
+[node name="TimeLabel" type="Label" parent="Margin/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Time: 0"

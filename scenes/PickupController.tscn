@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bbic3nkywhcoq"]
+
+[ext_resource type="Script" uid="uid://3uqj03fhvu8x" path="res://scenes/scripts/pickup_controller.gd" id="1_3tq5o"]
+
+[node name="PickupController" type="Node"]
+script = ExtResource("1_3tq5o")
